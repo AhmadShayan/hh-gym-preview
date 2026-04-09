@@ -4,22 +4,22 @@ import { motion } from "framer-motion";
 const zones = [
   {
     "name": "Free Weights",
-    "desc": "Full dumbbell rack, barbells, and power racks for heavy compound lifts.",
+    "desc": "Full dumbbell rack, barbells, and squat racks for heavy lifting.",
     "img": "/photos/zone-1.jpg"
   },
   {
     "name": "Machine Floor",
-    "desc": "Complete resistance machine lineup for targeted muscle work.",
+    "desc": "Complete resistance machine set for targeted muscle work.",
     "img": "/photos/zone-2.jpg"
   },
   {
     "name": "Cardio Area",
-    "desc": "Treadmills, stationary bikes, and ellipticals for conditioning.",
+    "desc": "Treadmills, bikes, and skipping space for conditioning.",
     "img": "/photos/zone-3.jpg"
   },
   {
     "name": "Functional Zone",
-    "desc": "Open-floor space for circuits, stretching, and mobility work.",
+    "desc": "Open floor for stretching, circuits, and movement training.",
     "img": "/photos/zone-4.jpg"
   }
 ];
@@ -27,22 +27,22 @@ const programs = [
   {
     "num": "01",
     "name": "Strength Training",
-    "desc": "Progressive overload plans for all experience levels."
+    "desc": "Progressive programs for raw strength at every level."
   },
   {
     "num": "02",
     "name": "Weight Loss",
-    "desc": "Structured cardio + nutrition guidance for real fat loss."
+    "desc": "Cardio + resistance combined for maximum fat loss."
   },
   {
     "num": "03",
     "name": "Personal Training",
-    "desc": "One-on-one sessions with a dedicated certified coach."
+    "desc": "Custom plans with dedicated coach attention every session."
   },
   {
     "num": "04",
-    "name": "Body Transformation",
-    "desc": "Complete recomposition programs — lose fat, build muscle."
+    "name": "Muscle Building",
+    "desc": "Hypertrophy-focused programming for size and definition."
   }
 ];
 
@@ -60,7 +60,7 @@ export default function Services() {
               </h2>
             </div>
             <p className="max-w-md text-chalk/70 text-lg leading-relaxed">
-              Full-floor setup with dedicated zones — so you're never waiting for equipment, even at peak hours.
+              All the equipment serious training demands — maintained, organised, and never overcrowded.
             </p>
           </motion.div>
           <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-5">

@@ -18,15 +18,15 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 min-h-screen flex flex-col justify-center pt-32 pb-20">
         <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} className="inline-flex items-center gap-3 w-fit">
           <div className="h-px w-12 bg-accent-500" />
-          <span className="text-accent-400 text-[10px] uppercase tracking-[0.35em] font-bold">Johar Town · 34 Members Strong</span>
+          <span className="text-accent-400 text-[10px] uppercase tracking-[0.35em] font-bold">Fatehgarh · 31 Members Strong</span>
         </motion.div>
 
         <motion.h1 initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2 }} className="display mt-6 text-[4rem] sm:text-[6rem] lg:text-[8rem] text-chalk max-w-5xl leading-[0.85]">
-          Elevate your.<br /><span className="accent-gradient-text">aura.</span>
+          Hit<br />harder.<br /><span className="accent-gradient-text">Every day.</span>
         </motion.h1>
 
         <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.5 }} className="mt-8 text-chalk/80 text-lg sm:text-xl max-w-xl leading-relaxed">
-          4.8-star rated gym in the heart of Johar Town — where 34 members have built their strongest selves. Your aura starts here.
+          4.8 stars. 31 members. H H GYM in Fatehgarh is where Lahore trains without ego — just hard work, consistent effort, and real results.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.7 }} className="mt-10 flex flex-wrap items-center gap-4">
@@ -44,8 +44,8 @@ export default function Hero() {
 
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1 }} className="mt-16 grid grid-cols-3 gap-6 max-w-2xl border-t border-accent-500/20 pt-8">
           <Stat icon={<Star className="fill-accent-400 text-accent-400" size={18} />} value={`${business.rating}★`} label={`${business.reviewCount} reviews`} />
-          <Stat icon={<Users className="text-accent-400" size={18} />} value="34+" label="Active members" />
-          <Stat icon={<Flame className="text-accent-400" size={18} />} value="Johar" label="Johar Town" />
+          <Stat icon={<Users className="text-accent-400" size={18} />} value="31+" label="Active members" />
+          <Stat icon={<Flame className="text-accent-400" size={18} />} value="Fatehgarh" label="Fatehgarh" />
         </motion.div>
       </div>
     </section>
